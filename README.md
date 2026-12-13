@@ -21,6 +21,7 @@
 - [**adaptive-nonuniform-sampling-tem**](https://github.com/K-Yashaswini4/adaptive-nonuniform-sampling-tem) — MATLAB code reproducing all figures and tables of the *Signal Processing* (Elsevier, 2026) paper on adaptive time-encoding sampling
 
 **AI & Machine Learning**
+- [**ddpm-diffusion-classifier-free-guidance**](https://github.com/K-Yashaswini4/ddpm-diffusion-classifier-free-guidance) — DDPMs with noise-schedule studies, conditional generation with classifier-free guidance, and diffusion-based classification
 - [**ebm-langevin-sampling-gaussian-process**](https://github.com/K-Yashaswini4/ebm-langevin-sampling-gaussian-process) — MALA/ULA Langevin sampling from a neural energy-based model; from-scratch Gaussian-process regression with EI/PI acquisition
 - [**llm-decoding-strategies-medusa**](https://github.com/K-Yashaswini4/llm-decoding-strategies-medusa) — Greedy, top-k, nucleus, trie-constrained and Medusa speculative decoding on Llama-2-7B for Hindi→English translation
 - [**ai-room-guard-agent**](https://github.com/K-Yashaswini4/ai-room-guard-agent) — Voice-activated room guard with face recognition, spoken escalation dialogue and evidence logging
