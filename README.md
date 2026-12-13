@@ -1,6 +1,6 @@
 ### 📄 Publications
 
-- **Cascading Bandits with Noisy Observations: Algorithms and Regret Bounds** — Y. Kaluguri, N. Karamchandani · *Under review, AISTATS 2027*
+- **Cascading Bandits with Noisy Observations: Algorithms and Regret Bounds** — Y. Kaluguri, N. Karamchandani · *Under review*
 - **Adaptive Non-Uniform Sampling of Bandlimited Signals via Algorithm-Encoder Co-Design** — K. Yashaswini\*, A. Arora\*, S. Mulleti · *Signal Processing (Elsevier), 2026* · [arXiv:2601.15790](https://arxiv.org/abs/2601.15790)
 - **A Non-Uniform Quantization Framework for Time-Encoding Machines** — K. Yashaswini\*, A. Arora\*, S. Mulleti · *Under review* · [arXiv:2511.02728](https://arxiv.org/abs/2511.02728)
 - **Linear-Bias Time Encoding for Low-Rate Quantized Representation of Bandlimited Signals** — A. Arora\*, K. Yashaswini\*, S. Mulleti · *Under review* · [arXiv:2511.09007](https://arxiv.org/abs/2511.09007)
