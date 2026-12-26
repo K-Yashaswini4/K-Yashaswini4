@@ -33,6 +33,7 @@
 
 **Signal and image processing**
 
+- [jpeg-compression](https://github.com/K-Yashaswini4/jpeg-compression): JPEG-style grayscale codec from scratch (block DCT, quantization, zig-zag, run-length and Huffman coding) with a full decoder; about 8:1 compression at 40.9 dB PSNR on a test image.
 - [image-registration-ncc-mutual-information](https://github.com/K-Yashaswini4/image-registration-ncc-mutual-information): rotation recovery with NCC, joint entropy and quadratic mutual information; affine registration from control points.
 - [image-enhancement-bilateral-histogram](https://github.com/K-Yashaswini4/image-enhancement-bilateral-histogram): bilateral filtering and global and local histogram equalization.
 - [fir-filter-8051-uart](https://github.com/K-Yashaswini4/fir-filter-8051-uart): 8-tap FIR low-pass filter in Embedded C on an 8051 board, with samples streamed from Python over UART.
