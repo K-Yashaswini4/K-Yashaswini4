@@ -21,6 +21,8 @@
 
 **Machine learning**
 
+- [llm-quantization-escort-companding](https://github.com/K-Yashaswini4/llm-quantization-escort-companding): 3-bit and 4-bit weight quantization of Qwen2.5-3B with power-law level placement; the Panter-Dite setting cuts 3-bit perplexity from 241.6 to 41.1.
+- [lora-depthwise-rank-allocation](https://github.com/K-Yashaswini4/lora-depthwise-rank-allocation): budget-matched study of how LoRA rank should be distributed across layers (Qwen2.5-0.5B, Banking77, three seeds, paired bootstrap intervals).
 - [ddpm-diffusion-classifier-free-guidance](https://github.com/K-Yashaswini4/ddpm-diffusion-classifier-free-guidance): diffusion models with noise-schedule experiments, classifier-free guidance and diffusion-based classification.
 - [ebm-langevin-sampling-gaussian-process](https://github.com/K-Yashaswini4/ebm-langevin-sampling-gaussian-process): MALA and ULA sampling from a neural energy-based model; Gaussian-process regression with EI/PI acquisition.
 - [llm-decoding-strategies-medusa](https://github.com/K-Yashaswini4/llm-decoding-strategies-medusa): greedy, top-k, nucleus, trie-constrained and Medusa decoding on Llama-2-7B for Hindi-English translation.
