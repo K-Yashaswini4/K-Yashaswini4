@@ -21,6 +21,7 @@
 
 **Machine learning**
 
+- [llm-cascade-noisy-evaluator-arms](https://github.com/K-Yashaswini4/llm-cascade-noisy-evaluator-arms): five small LLMs paired with fine-tuned BERT-family verifiers on financial news, measuring true accuracy and the verifiers' false-accept and false-reject rates.
 - [llm-quantization-escort-companding](https://github.com/K-Yashaswini4/llm-quantization-escort-companding): 3-bit and 4-bit weight quantization of Qwen2.5-3B with power-law level placement; the Panter-Dite setting cuts 3-bit perplexity from 241.6 to 41.1.
 - [lora-depthwise-rank-allocation](https://github.com/K-Yashaswini4/lora-depthwise-rank-allocation): budget-matched study of how LoRA rank should be distributed across layers (Qwen2.5-0.5B, Banking77, three seeds, paired bootstrap intervals).
 - [ddpm-diffusion-classifier-free-guidance](https://github.com/K-Yashaswini4/ddpm-diffusion-classifier-free-guidance): diffusion models with noise-schedule experiments, classifier-free guidance and diffusion-based classification.
